@@ -1,0 +1,8 @@
+# Sample coordinate inputs for geo-coords
+# decimal form:
+51.5074,-0.1278
+40.7128,-74.0060
+
+# DMS form:
+40°26'46"N 79°58'56"W
+48°51'12"N 2°21'9"E

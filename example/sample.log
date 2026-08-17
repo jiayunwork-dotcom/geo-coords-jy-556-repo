@@ -1,0 +1,13 @@
+$ geo-coords parse "51.5074,-0.1278"
+lat=51.5074 lon=-0.1278
+in_range=true hemisphere_consistent=true
+
+$ geo-coords parse "40°26'46\"N 79°58'56\"W"
+lat=40.4461 lon=-79.9822
+in_range=true hemisphere_consistent=true
+
+$ geo-coords dist "40.7,-74.0" "51.5,-0.1"
+distance_km=5589.0000
+
+$ geo-coords bearing "40.7,-74.0" "51.5,-0.1"
+bearing_deg=51.0000
